@@ -1,0 +1,93 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f194440299-960.jpg",
+   "files": [
+    "photo-f194440299-500.jpg",
+    "photo-f194440299-960.jpg"
+   ],
+   "id": "f194440299",
+   "alt": "Woman using her laptop at the home",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman_using_her_laptop_at_the_home.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f198256649.jpg",
+   "files": [
+    "photo-f198256649-500.jpg",
+    "photo-f198256649-960.jpg",
+    "photo-f198256649.jpg"
+   ],
+   "id": "f198256649",
+   "alt": "Woman sits at desk working on laptop in home office",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman_sits_at_desk_working_on_laptop_in_home_office.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f186269466.jpg",
+   "files": [
+    "photo-f186269466-500.jpg",
+    "photo-f186269466-960.jpg",
+    "photo-f186269466.jpg"
+   ],
+   "id": "f186269466",
+   "alt": "Professional woman working at desk with laptop and documents in bright office setting",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Professional_woman_working_at_desk_with_laptop_and_documents_in_bright_office_setting.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f61684735.jpg",
+   "files": [
+    "photo-f61684735-500.jpg",
+    "photo-f61684735-960.jpg",
+    "photo-f61684735.jpg"
+   ],
+   "id": "f61684735",
+   "alt": "Desktop with laptop and calculator (Unsplash)",
+   "by": "Anonymous Unknown author",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f124720419-960.jpg",
+   "files": [
+    "photo-f124720419-500.jpg",
+    "photo-f124720419-960.jpg"
+   ],
+   "id": "f124720419",
+   "alt": "Woman using a laptop in a meeting room (30849337807)",
+   "by": "Rawpixel Ltd",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman_using_a_laptop_in_a_meeting_room_(30849337807).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f58802612.jpg",
+   "files": [
+    "photo-f58802612-500.jpg",
+    "photo-f58802612-960.jpg",
+    "photo-f58802612.jpg"
+   ],
+   "id": "f58802612",
+   "alt": "Books, pencils, laptop, and iphone on a desk (Unsplash)",
+   "by": "Aleks Dorohovich aleksdorohovich",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Books,_pencils,_laptop,_and_iphone_on_a_desk_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
