@@ -257,6 +257,25 @@ img { max-width: 100%; height: auto; display: block; }
 .channel span { font-size: 15px; color: rgba(255, 255, 255, .8); }
 .channel svg { width: 32px; height: 32px; fill: none; stroke: var(--accent); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 6px; }
 
+/* Floating Telegram bot button */
+.tg-float {
+  position: fixed; inset-block-end: 20px; inset-inline-end: 20px; z-index: 50;
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 56px; padding: 0 20px 0 16px; border-radius: 999px;
+  background: #229ED9; color: #fff; text-decoration: none; font-weight: 700; font-size: 16px;
+  box-shadow: 0 10px 28px -10px rgba(20, 38, 26, .55);
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease), background .2s;
+}
+.tg-float:hover { transform: translateY(-2px); background: #1C8EC4; box-shadow: 0 14px 30px -10px rgba(20, 38, 26, .6); }
+.tg-float:active { transform: translateY(1px) scale(.97); transition-duration: .06s; }
+.tg-float:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.tg-float svg { width: 26px; height: 26px; fill: currentColor; flex: none; }
+@media (max-width: 640px) {
+  .tg-float { padding: 0; width: 56px; justify-content: center; inset-block-end: 16px; inset-inline-end: 16px; }
+  .tg-float-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) { .tg-float { transition: none; } }
+
 /* Footer */
 .site-footer { padding: 24px 0; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
